@@ -1,0 +1,1 @@
+docker exec -it postgres_pgvector psql -U admin -d vectordb
